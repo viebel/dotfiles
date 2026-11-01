@@ -20,7 +20,7 @@ done
 # --- Packages -----------------------------------------------------------------
 FORMULAE=(
   zsh zinit starship zoxide fzf ripgrep the_silver_searcher lsd bat jq
-  tmux neovim git gnupg htop node python cmake stow
+  tmux neovim git diff-so-fancy gnupg htop node python cmake stow
 )
 info "Installing brew formulae"
 brew install "${FORMULAE[@]}"
